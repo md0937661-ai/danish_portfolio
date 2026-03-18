@@ -2,7 +2,7 @@ import React from 'react'
 import './Hero.css'
 import profile_img from "../assets/profile_img.png";
 import AnchorLink from 'react-anchor-link-smooth-scroll'
-import resume from "../assets/resume.pdf";
+
 
 
 
@@ -23,7 +23,7 @@ const Hero = () => {
         <div className="hero-connect"><AnchorLink className = 'anchor-link' offset = {50} href = "#contact">
                 Connect With Me</AnchorLink></div>
         <div className="hero-resume"
-        onClick={() => window.open(resume)}> My resume</div>
+         onClick={() => window.open("/resume.pdf")}> My resume</div>
      </div>
     </div>
   )
